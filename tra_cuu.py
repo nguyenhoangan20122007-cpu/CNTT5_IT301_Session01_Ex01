@@ -1,6 +1,3 @@
-"""Tra cứu đơn hàng theo mã trên Shopee."""
-
-
 def find_order(orders, code):
     # Trả về (vị trí của đơn có mã code, số đơn đã xét).
     # Đơn "Đã hủy" coi như không có. Không tìm thấy thì trả về (None, số đơn đã xét).
