@@ -1,6 +1,4 @@
 def find_order(orders, code):
-    # Trả về (vị trí của đơn có mã code, số đơn đã xét).
-    # Đơn "Đã hủy" coi như không có. Không tìm thấy thì trả về (None, số đơn đã xét).
     i = 0
     checked = 0
     while i < len(orders):
